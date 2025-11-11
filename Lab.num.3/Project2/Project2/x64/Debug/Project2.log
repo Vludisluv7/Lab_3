@@ -1,0 +1,5 @@
+﻿  Project2.cpp
+C:\Users\Vladislav\source\repos\Project2\Project2\Project2.cpp(20,9): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Vladislav\source\repos\Project2\Project2\Project2.cpp(22,13): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+C:\Users\Vladislav\source\repos\Project2\Project2\Project2.cpp(23,14): warning C4244: =: преобразование "double" в "int", возможна потеря данных
+  Project2.vcxproj -> C:\Users\Vladislav\source\repos\Project2\x64\Debug\Project2.exe
